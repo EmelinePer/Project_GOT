@@ -1,0 +1,7 @@
+pandas scipy
+networkx
+spacy
+pandas
+geopandas 
+requests
+beautifulsoup
